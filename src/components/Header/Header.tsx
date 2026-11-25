@@ -1,7 +1,9 @@
 import React, { useEffect, useRef, useState } from 'react'
 import type { Template } from '../../templates'
 import { extractTitle } from '../../utils/renderer'
-import { Check, Code2, Copy, Download, Image, Loader2, Moon, MoreHorizontal, PanelLeft, PenLine, Sun } from 'lucide-react'
+import { BookOpen, Check, Code2, Copy, Download, Image, Loader2, Moon, MoreHorizontal, PanelLeft, PenLine, Sun } from 'lucide-react'
+
+const guideUrl = `${import.meta.env.BASE_URL}guide/`
 
 type ActionHandler = () => void | Promise<void>
 type CopyHandler = () => boolean | Promise<boolean>
@@ -75,6 +77,7 @@ export default function Header({ template, markdown, onToggleSidebar, onCopyRich
 
       <nav className="header-actions" aria-label="文章操作">
         <div className="header-secondary-actions">
+        <a className="icon-button" href={guideUrl} aria-label="排版使用指南" title="排版使用指南"><BookOpen size={17} /></a>
         <button className="icon-button appearance-button" onClick={() => void onToggleDark()} aria-label={darkMode ? '浅色模式' : '深色模式'} title={darkMode ? '浅色模式' : '深色模式'}>
           {darkMode ? <Sun size={17} /> : <Moon size={17} />}
         </button>
@@ -92,6 +95,7 @@ export default function Header({ template, markdown, onToggleSidebar, onCopyRich
         <details className="mobile-actions-menu" ref={mobileMenu}>
           <summary aria-label="更多文章操作" title="更多操作"><MoreHorizontal size={20} /></summary>
           <div className="mobile-menu-content">
+            <a href={guideUrl}><BookOpen size={16} />排版使用指南</a>
             <button onClick={() => { closeMobileMenu(); void handleCopy('html', onCopyHTML) }} disabled={copyingType !== null}><Code2 size={16} />复制 HTML 源码</button>
             <button onClick={() => { closeMobileMenu(); void onExportHTML() }}><Download size={16} />导出 HTML 文件</button>
             <button onClick={() => { closeMobileMenu(); void onGeneratePoster() }}><Image size={16} />生成海报</button>

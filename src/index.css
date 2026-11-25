@@ -243,8 +243,8 @@ button svg { flex-shrink: 0; }
 .mobile-actions-menu summary:hover, .mobile-actions-menu[open] summary { background: var(--accent-soft); color: var(--accent); }
 .mobile-actions-menu summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .mobile-menu-content { position: absolute; right: 0; top: 43px; width: 190px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 12px 36px #16271d25; padding: 6px; }
-.mobile-menu-content button { background: transparent; color: var(--ink); width: 100%; border: 0; border-radius: 5px; display: flex; align-items: center; gap: 10px; padding: 11px 10px; font-size: 12px; text-align: left; }
-.mobile-menu-content button:hover { background: var(--accent-soft); }
+.mobile-menu-content :is(button, a) { background: transparent; color: var(--ink); width: 100%; border: 0; border-radius: 5px; display: flex; align-items: center; gap: 10px; padding: 11px 10px; font-size: 12px; text-align: left; }
+.mobile-menu-content :is(button, a):hover { background: var(--accent-soft); }
 @media (max-width: 700px) {
   .header-secondary-actions { display: none; }
   .mobile-actions-menu { display: block; }

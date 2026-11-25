@@ -6,6 +6,8 @@
 
 ## Docs
 
+- [微信公众号 Markdown 排版使用指南](https://aipmandy.github.io/MDskill-Web/guide/)：实际操作步骤、复制检查和导出区别。
+
 - [README](https://github.com/AIPMAndy/MDskill-Web/blob/main/README.md): 项目说明（中文）
 - [CLI.md](https://github.com/AIPMAndy/MDskill-Web/blob/main/CLI.md): 命令行工具文档
 - [README_EN.md](https://github.com/AIPMAndy/MDskill-Web/blob/main/README_EN.md): English README
