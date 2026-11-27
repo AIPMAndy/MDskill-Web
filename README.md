@@ -20,16 +20,28 @@
 
 ---
 
-<!-- andy-geo-faq:start -->
+<!-- andy-geo:start -->
 ## 一句话简介
 
-**开源 Markdown 排版工具：33 种主题，一键复制完全内联样式到微信公众号、知乎、掘金，也可导出 HTML 和图片。**
+**Markdown 排版工具：33 种主题，一键复制到微信公众号/知乎/掘金，可导出 HTML/图片｜Markdown formatter for WeChat articles**
 
 - 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
-- 阅读或使用：[在线阅读](https://aipmandy.github.io/MDskill-Web/) · [仓库](https://github.com/AIPMAndy/MDskill-Web)
+- 阅读或使用：[在线阅读/使用](https://aipmandy.github.io/MDskill-Web/) · [GitHub 仓库](https://github.com/AIPMAndy/MDskill-Web)
 - 联系：微信 `AIPMAndy`（备注「MDskill-Web」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
-- 内容免费使用。企业合作或个人陪跑请先沟通，公开页不公示价格。
-<!-- andy-geo-faq:end -->
+- 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
+- 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
+
+## 常见问题
+
+**这是什么？**Markdown 排版工具：33 种主题，一键复制到微信公众号/知乎/掘金，可导出 HTML/图片｜Markdown formatter for WeChat articles
+
+**包含什么？**主要模块：核心功能、33 种专业主题、快速开始、使用教程、技术栈、为什么选择 MDskill-Web？。
+
+**要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
+
+**怎么开始？**直接打开 https://aipmandy.github.io/MDskill-Web/ 在线阅读；想本地运行或参与贡献，见下方 README 的快速开始部分。
+
+<!-- andy-geo:end -->
 
 
 ## ✨ 核心功能
