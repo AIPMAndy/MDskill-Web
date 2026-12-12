@@ -78,3 +78,36 @@ AI 的普及让内容生产的门槛降低，但同时也意味着——**同质
 
 从今天开始，写下你的第一篇文章。
 `
+
+export const englishSample = `# Building a personal brand in the age of AI
+
+A practical way to stand out is to describe a problem you solved, show the work and invite readers to try the method themselves.
+
+## What do readers remember?
+
+People remember **a useful example**. Give them a concrete starting point and a result they can verify.
+
+> When you teach a process, include the decisions that made it work.
+
+## Three steps to a first draft
+
+### 1. Choose one reader
+
+Write down a question someone has actually asked you.
+
+- Describe the original situation.
+- Show a change you tried.
+- Explain what you learned.
+
+### 2. Pick a format
+
+| Format | What to include |
+| --- | --- |
+| Tutorial | A worked example |
+| Field notes | A decision and its result |
+| Review | A comparison and the tradeoffs |
+
+### 3. Edit for the screen
+
+Try a different theme above. Switch to the phone preview to check paragraph length before you copy your article.
+`

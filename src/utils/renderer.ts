@@ -269,11 +269,11 @@ export function generateExportHTML(html: string, styles: TemplateStyles, title: 
   const css = generateTemplateCSS(styles)
   
   return `<!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="${/[\u3400-\u9fff]/.test(title+html)?'zh-CN':'en'}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${title}</title>
+  <title>${title.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}</title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { 
@@ -296,9 +296,9 @@ export function generateExportHTML(html: string, styles: TemplateStyles, title: 
 /**
  * Extract title from markdown
  */
-export function extractTitle(markdown: string): string {
+export function extractTitle(markdown: string, fallback = '未命名文章'): string {
   const match = markdown.match(/^#\s+(.+)$/m)
-  return match ? match[1].trim() : '未命名文章'
+  return match ? match[1].trim() : fallback
 }
 
 function inlineComputedStyles(root: HTMLElement) {
@@ -483,11 +483,20 @@ export async function copyHTMLSource(html: string): Promise<boolean> {
     // Fallback
     const textarea = document.createElement('textarea')
     textarea.value = html
+    const previous = document.activeElement
+    textarea.style.position = 'fixed'
+    textarea.style.left = '-9999px'
+    textarea.readOnly = true
     document.body.appendChild(textarea)
-    textarea.select()
-    const copied = document.execCommand('copy')
-    document.body.removeChild(textarea)
-    return copied
+    try {
+      textarea.select()
+      return document.execCommand('copy')
+    } catch {
+      return false
+    } finally {
+      textarea.remove()
+      if (previous instanceof HTMLElement) previous.focus({ preventScroll: true })
+    }
   }
 }
 

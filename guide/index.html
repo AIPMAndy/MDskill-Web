@@ -31,6 +31,11 @@
     body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
     a { color: #285c46; text-underline-offset: .2em; }
     nav, footer { font-size: .92rem; }
+    footer b { user-select: all; }
+    nav a, footer a, footer button { display: inline-flex; align-items: center; min-height: 44px; }
+    :focus-visible { outline: 3px solid #285c46; outline-offset: 3px; }
+    h1, h2 { text-wrap: balance; }
+    @media (max-width: 420px) { ol, ul { padding-inline-start: 1.5rem; } }
     footer { border-top: 1px solid #cbd6cc; padding-top: 1rem; margin-top: 2rem; }
     h1 { line-height: 1.2; font-size: clamp(2rem, 5vw, 3rem); }
     h2 { font-size: 1.32rem; margin-top: 2rem; }
@@ -38,7 +43,8 @@
   </style>
 </head>
 <body>
-  <nav aria-label="项目导航"><a href="../">MDskill-Web 在线编辑器</a></nav>
+  <button id="language" style="float:right;min-height:44px;border:1px solid currentColor;border-radius:20px;background:none;padding:6px 14px;color:inherit">EN</button>
+<section id="zh"><nav aria-label="项目导航"><a href="../">MDskill-Web 在线编辑器</a></nav>
   <main>
     <article>
       <h1>微信公众号 Markdown 排版指南</h1>
@@ -58,6 +64,45 @@
       </ul>
     </article>
   </main>
-  <footer>作者 <a href="https://metaver.vip/">AI酋长Andy</a> · <a href="https://github.com/AIPMAndy/MDskill-Web">项目源码和版本记录</a></footer>
-</body>
-</html>
+  <footer>微信 <b>AIPMAndy</b> <button type="button" data-contact aria-live="polite">复制</button> · <a href="https://x.com/AIPMAndy">X @AIPMAndy</a> · <a href="https://metaver.vip/">个人官网</a> · <a href="https://github.com/AIPMAndy/MDskill-Web">项目源码和版本记录</a> · <a href="https://www.a6no1.cn/">公司官网</a></footer>
+</section><section lang="en" id="en" hidden><nav><a href="../">← Open MDskill</a></nav>
+<main><article>
+<h1>Format Markdown for WeChat</h1>
+<p>Paste your draft, pick a theme, then use Copy rich text to put the rich text on your clipboard.</p>
+<h2>From draft to preview</h2>
+<ol><li>Use Markdown headings, lists and quotes to give your article structure.</li>
+<li>Choose All themes or use the quick picks. Select Compare to switch between your last two themes.</li>
+<li>Check the phone preview, then copy the formatted article and paste it in your publishing editor.</li>
+<li>Preview images, links and code again on the destination platform. Its editor may change the styles.</li></ol>
+<h2>Choose an output</h2>
+<ul><li><strong>Copy rich text</strong> keeps the rich text for editors such as WeChat.</li><li><strong>Export HTML</strong> saves a standalone page. Use Copy HTML for source code.</li><li><strong>Make poster</strong> uses the title, quote and headings to make a cover image.</li></ul></article></main>
+<footer>WeChat <b>AIPMAndy</b> <button type="button" data-contact aria-live="polite">Copy</button> · <a href="https://x.com/AIPMAndy">X @AIPMAndy</a> · <a href="https://metaver.vip/">Personal site</a> · <a href="https://github.com/AIPMAndy/MDskill-Web">GitHub</a> · <a href="https://www.a6no1.cn/">Company site</a></footer></section>
+<script type="module">
+import {initialLanguage,saveLanguage} from '../src/locale'
+const button=document.getElementById('language')
+const title=document.title
+let en=initialLanguage()
+function show(){
+  document.documentElement.lang=en?'en':'zh-CN'
+  document.title=en?'WeChat formatting guide · MDskill':title
+  button.textContent=en?'中文':'EN'
+  document.getElementById('zh').hidden=en
+  document.getElementById('en').hidden=!en
+}
+button.onclick=()=>{en=!en;saveLanguage(en);show()}
+show()
+document.querySelectorAll('[data-contact]').forEach(btn=>{
+  const label=btn.textContent
+  btn.onclick=async ()=>{
+    try {
+      await navigator.clipboard.writeText('AIPMAndy')
+      btn.textContent=en?'Copied':'已复制'
+    } catch {
+      window.getSelection()?.selectAllChildren(btn.previousElementSibling)
+      btn.textContent=en?'Copy manually':'请手动复制'
+    }
+    setTimeout(()=>btn.textContent=label,3000)
+  }
+})
+</script>
+</body></html>
