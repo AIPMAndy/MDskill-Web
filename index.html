@@ -22,16 +22,40 @@
 <meta name="twitter:title" content="MDskill · Markdown 排版与公众号编辑器">
 <meta name="twitter:description" content="编辑 Markdown，对比 33 种主题并实时预览不同尺寸，一键复制富文本排版或导出 HTML 和海报。">
 <meta name="twitter:image" content="https://aipmandy.github.io/MDskill-Web/og.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "MDskill · Markdown 排版与公众号编辑器", "url": "https://aipmandy.github.io/MDskill-Web/", "description": "编辑 Markdown，对比 33 种主题并实时预览不同尺寸，一键复制富文本排版或导出 HTML 和海报。", "inLanguage": ["zh-CN", "en"], "image": "https://aipmandy.github.io/MDskill-Web/og.png", "author": {"@type": "Person", "name": "Andy", "url": "https://metaver.vip/", "sameAs": ["https://github.com/AIPMAndy"]}, "operatingSystem": "Any", "applicationCategory": "MultimediaApplication"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"MDskill · Markdown 排版与公众号编辑器","url":"https://aipmandy.github.io/MDskill-Web/","description":"编辑 Markdown，对比 33 种主题并实时预览不同尺寸，一键复制富文本排版或导出 HTML 和海报。","inLanguage":["zh-CN","en"],"image":"https://aipmandy.github.io/MDskill-Web/og.png","author":{"@type":"Person","name":"Andy","url":"https://metaver.vip/","sameAs":["https://github.com/AIPMAndy"]},"operatingSystem":"Any","applicationCategory":"MultimediaApplication","subjectOf":{"@type":"TechArticle","url":"https://aipmandy.github.io/MDskill-Web/guide/","name":"微信公众号 Markdown 排版指南"}}</script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  </head>
+  
+<link rel="alternate" type="text/markdown" href="https://aipmandy.github.io/MDskill-Web/assets/usage.md" title="MDskill-Web · Markdown">
+<link rel="alternate" type="application/json" href="https://aipmandy.github.io/MDskill-Web/assets/usage.json" title="MDskill-Web · JSON">
+<style>
+body:has(#root > .editor-intro){overflow:auto}
+#root:has(> .editor-intro){height:auto}
+.editor-intro{max-width:46rem;margin:0 auto;padding:clamp(24px,5vh,52px) 1.25rem 2rem;line-height:1.65;font:16px/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
+.editor-intro h1,.editor-intro h2{font-weight:700;line-height:1.35;text-wrap:balance}
+.editor-intro h2{margin-top:1.5em}
+.editor-intro p,.editor-intro pre{margin-top:1em}
+.editor-intro a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:4px;color:#245936}
+.editor-intro a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@supports not selector(:has(*)){.editor-intro{overflow-y:auto;max-height:100vh}}
+</style></head>
   <body>
     <div id="root">
-      <main style="max-width: 46rem; margin: 0 auto; padding: 12vh 1.25rem 0; line-height: 1.7">
-        <h1>MDskill-Web Markdown 排版工具</h1>
-        <p>在线编辑 Markdown，选择主题并实时预览。复制富文本后可粘贴到微信公众号、知乎或掘金，也可以导出 HTML 或生成图片。</p>
-        <p><a href="%BASE_URL%guide/">微信公众号排版使用指南</a> · <a href="https://github.com/AIPMAndy/MDskill-Web">GitHub 源码</a></p>
-        <noscript><p>启用 JavaScript 后可使用在线编辑器。</p></noscript>
+      <main class="editor-intro">
+        <h1 style="font-size:clamp(24px,4vw,38px)">MDskill-Web · Markdown 排版与公众号编辑器</h1>
+        <p>选择 33 种主题之一，预览手机、平板或桌面排版。编辑、预览与导出需启用 JavaScript。</p>
+        <p><a href="%BASE_URL%guide/">排版指南</a> · <a href="%BASE_URL%?template=wechat-elegant&amp;view=mobile">公众号主题与手机预览</a> · <a href="https://github.com/AIPMAndy/MDskill-Web">GitHub 源码</a></p>
+        <h2 style="font-size:20px">如何把 Markdown 排成公众号图文？海报能保存全文吗？</h2>
+        <p>在 MDskill-Web 粘贴 Markdown，选主题后用「复制排版」取得富文本。保存全文用「导出 HTML」。PNG 海报提取标题、首条引用和最多四个二级标题，正文不会完整铺到海报上。</p>
+        <pre style="white-space:pre-wrap;padding:1rem;background:#eff3ef;color:#203b30"><code># 春季读书会
+
+> 周六共读
+
+## 导读
+
+带上一本书。</code></pre>
+        <p>初次打开有示例，回访可能恢复同一浏览器的草稿。先备份旧稿，再替换正文。不要把稿件写进网址。导出 HTML 中的远程图片仍可能依赖网络。</p><p>空白文稿无法复制排版。先添加正文。剪贴板受限时在弹窗内手动复制，粘贴后再检查目标平台的样式。</p>
+        <p lang="en">Paste Markdown, choose a theme and copy rich text. Export HTML for the full article. The PNG poster uses the title, the first blockquote and up to four level-two headings.</p>
+        <p>使用说明与可验证示例 · <a href="assets/usage.md">Markdown</a> · <a href="assets/usage.json">JSON</a> · <a href="llms.txt">llms.txt</a></p>
       </main>
     </div>
     <script type="module" src="/src/main.tsx"></script>

@@ -1,6 +1,21 @@
 # MDskill-Web
 
-> MDskill-Web 是 AI酋长Andy 开源的 Markdown 排版工具。适合公众号作者、技术博主和个人创作者。它提供 33 种主题，一键复制完全内联样式的排版到微信公众号、知乎、掘金，也能导出 HTML 和图片。
+> 在 MDskill-Web 粘贴 Markdown，选主题后用「复制排版」取得富文本。保存全文用「导出 HTML」。PNG 海报提取标题、首条引用和最多四个二级标题，正文不会完整铺到海报上。
+
+## 如何把 Markdown 排成公众号图文？海报能保存全文吗？
+
+Paste Markdown, choose a theme and copy rich text. Export HTML for the full article. The PNG poster uses the title, the first blockquote and up to four level-two headings.
+
+- [使用说明 · Markdown](https://aipmandy.github.io/MDskill-Web/assets/usage.md)
+- [输入与预期输出 · JSON](https://aipmandy.github.io/MDskill-Web/assets/usage.json)
+- [排版指南](https://aipmandy.github.io/MDskill-Web/guide/)
+- [仅指定主题与预览宽度](https://aipmandy.github.io/MDskill-Web/?template=wechat-elegant&view=mobile)
+- [海报字段](https://github.com/AIPMAndy/MDskill-Web/blob/5aef54faf04f88a070cbfd8b6a315d861c42f11c/src/components/Poster/PosterModal.tsx)
+- [预览与导出](https://github.com/AIPMAndy/MDskill-Web/blob/5aef54faf04f88a070cbfd8b6a315d861c42f11c/src/App.tsx)
+
+初次打开有示例，回访可能恢复同一浏览器的草稿。先备份旧稿，再替换正文。不要把稿件写进网址。导出 HTML 中的远程图片仍可能依赖网络。
+
+空白文稿无法复制排版。先添加正文。剪贴板受限时在弹窗内手动复制，粘贴后再检查目标平台的样式。
 
 作者：AI酋长Andy（GitHub https://github.com/AIPMAndy ，X https://x.com/AIPMAndy ，个人网站 https://metaver.vip/ ）
 

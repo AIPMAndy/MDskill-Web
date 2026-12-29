@@ -13,19 +13,7 @@
   <meta property="og:url" content="https://aipmandy.github.io/MDskill-Web/guide/">
   <meta property="og:image" content="https://aipmandy.github.io/MDskill-Web/og.png">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "TechArticle",
-      "@id": "https://aipmandy.github.io/MDskill-Web/guide/#article",
-      "headline": "微信公众号 Markdown 排版指南",
-      "url": "https://aipmandy.github.io/MDskill-Web/guide/",
-      "inLanguage": "zh-CN",
-      "image": "https://aipmandy.github.io/MDskill-Web/og.png",
-      "author": {"@type": "Person", "@id": "https://metaver.vip/#person", "name": "AI酋长Andy", "url": "https://metaver.vip/"},
-      "about": {"@type": "SoftwareApplication", "name": "MDskill-Web", "url": "https://aipmandy.github.io/MDskill-Web/"}
-    }
-  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","@id":"https://aipmandy.github.io/MDskill-Web/guide/#article","headline":"微信公众号 Markdown 排版指南","url":"https://aipmandy.github.io/MDskill-Web/guide/","inLanguage":["zh-CN","en"],"image":"https://aipmandy.github.io/MDskill-Web/og.png","author":{"@type":"Person","@id":"https://metaver.vip/#person","name":"AI酋长Andy","url":"https://metaver.vip/"},"about":{"@type":"SoftwareApplication","name":"MDskill-Web","url":"https://aipmandy.github.io/MDskill-Web/"},"hasPart":{"@type":"Question","name":"如何把 Markdown 排成公众号图文？海报能保存全文吗？","acceptedAnswer":{"@type":"Answer","text":"在 MDskill-Web 粘贴 Markdown，选主题后用「复制排版」取得富文本。保存全文用「导出 HTML」。PNG 海报提取标题、首条引用和最多四个二级标题，正文不会完整铺到海报上。"}}}</script>
   <style>
     :root { color-scheme: light; background: #f5f6f3; color: #28352e; font: 17px/1.75 system-ui, sans-serif; }
     body { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
@@ -40,14 +28,35 @@
     h1 { line-height: 1.2; font-size: clamp(2rem, 5vw, 3rem); }
     h2 { font-size: 1.32rem; margin-top: 2rem; }
     li + li { margin-top: .4rem; }
+    h1 {clear:both;padding-top:.25em}
+    p a {display:inline-flex;min-height:44px;align-items:center}
+    pre {padding:1rem;white-space:pre-wrap;border-left:3px solid #396346;background:white;overflow-wrap:anywhere}
+    nav {margin-block-end:16px}
   </style>
+
+<link rel="alternate" type="text/markdown" href="https://aipmandy.github.io/MDskill-Web/assets/usage.md" title="MDskill-Web · Markdown">
+<link rel="alternate" type="application/json" href="https://aipmandy.github.io/MDskill-Web/assets/usage.json" title="MDskill-Web · JSON">
+<link rel="alternate" type="text/plain" href="https://aipmandy.github.io/MDskill-Web/llms.txt" title="llms.txt">
 </head>
 <body>
-  <button id="language" style="float:right;min-height:44px;border:1px solid currentColor;border-radius:20px;background:none;padding:6px 14px;color:inherit">EN</button>
-<section id="zh"><nav aria-label="项目导航"><a href="../">MDskill-Web 在线编辑器</a></nav>
-  <main>
+  <button hidden id="language" style="float:right;min-height:44px;border:1px solid currentColor;border-radius:20px;background:none;padding:6px 14px;color:inherit">EN</button>
+<main><h1 id="guide-title">微信公众号 Markdown 排版指南</h1>
+<section id="zh" lang="zh-CN"><nav aria-label="项目导航"><a href="../">MDskill-Web 在线编辑器</a></nav>
     <article>
-      <h1>微信公众号 Markdown 排版指南</h1>
+      <h2>如何把 Markdown 排成公众号图文？海报能保存全文吗？</h2>
+      <p>在 MDskill-Web 粘贴 Markdown，选主题后用「复制排版」取得富文本。保存全文用「导出 HTML」。PNG 海报提取标题、首条引用和最多四个二级标题，正文不会完整铺到海报上。</p>
+      <pre><code># 春季读书会
+
+> 周六共读
+
+## 导读
+
+带上一本书。</code></pre>
+      <p>海报可见「春季读书会」「周六共读」「导读」。完整段落「带上一本书。」请在 HTML 文件中核对。</p>
+      <p>初次打开有示例，回访可能恢复同一浏览器的草稿。先备份旧稿，再替换正文。不要把稿件写进网址。导出 HTML 中的远程图片仍可能依赖网络。</p><p>空白文稿无法复制排版。先添加正文。剪贴板受限时在弹窗内手动复制，粘贴后再检查目标平台的样式。</p>
+      <p><a href="../?template=wechat-elegant&amp;view=mobile">查看手机排版</a> · <a href="../assets/usage.md">Markdown</a> · <a href="../assets/usage.json">JSON</a> · <a href="../llms.txt">llms.txt</a></p>
+
+
       <p>把 Markdown 放进 MDskill-Web，在预览区选好样式，点击「复制排版」，再粘贴到公众号编辑器。这一步会把排版样式连同正文一起复制成富文本。</p>
       <h2>从原稿到公众号草稿</h2>
       <ol>
@@ -60,14 +69,24 @@
       <ul>
         <li><strong>复制排版</strong>用于公众号、知乎、掘金等接受富文本粘贴的编辑器。</li>
         <li><strong>导出 HTML</strong>用于保存成独立网页文件。需要源码时，用「复制 HTML 源码」。</li>
-        <li><strong>生成海报</strong>用于把排版保存为图片，例如单独分享一张长图。</li>
+        <li><strong>生成海报</strong>生成一张摘要图。需要保留全部段落时请导出 HTML。</li>
       </ul>
     </article>
-  </main>
   <footer>微信 <b>AIPMAndy</b> <button type="button" data-contact aria-live="polite">复制</button> · <a href="https://x.com/AIPMAndy">X @AIPMAndy</a> · <a href="https://metaver.vip/">个人官网</a> · <a href="https://github.com/AIPMAndy/MDskill-Web">项目源码和版本记录</a> · <a href="https://www.a6no1.cn/">公司官网</a></footer>
 </section><section lang="en" id="en" hidden><nav><a href="../">← Open MDskill</a></nav>
-<main><article>
-<h1>Format Markdown for WeChat</h1>
+<article>
+<h2>How can I format a WeChat article? Does a poster include the full text?</h2><p>Paste Markdown, choose a theme and copy rich text. Export HTML for the full article. The PNG poster uses the title, the first blockquote and up to four level-two headings.</p><pre><code># Reading club
+
+&gt; Saturday
+
+## Agenda
+
+Bring a book.</code></pre>
+<p>Check that “Bring a book.” appears in the exported HTML. The PNG uses the title, quote and heading.</p>
+<p>A new editor starts with a sample. A returning browser may restore a draft. Back it up before replacing text. Keep drafts out of URLs. Remote images may still need a connection.</p><p>Enter text before copying. If clipboard access fails, copy manually from the dialog and check formatting in the destination editor.</p>
+<p><a href="../?template=wechat-elegant&amp;view=mobile">Preview the phone layout</a> · <a href="../assets/usage.md">Markdown</a> · <a href="../assets/usage.json">JSON</a> · <a href="../llms.txt">llms.txt</a></p>
+
+
 <p>Paste your draft, pick a theme, then use Copy rich text to put the rich text on your clipboard.</p>
 <h2>From draft to preview</h2>
 <ol><li>Use Markdown headings, lists and quotes to give your article structure.</li>
@@ -75,17 +94,24 @@
 <li>Check the phone preview, then copy the formatted article and paste it in your publishing editor.</li>
 <li>Preview images, links and code again on the destination platform. Its editor may change the styles.</li></ol>
 <h2>Choose an output</h2>
-<ul><li><strong>Copy rich text</strong> keeps the rich text for editors such as WeChat.</li><li><strong>Export HTML</strong> saves a standalone page. Use Copy HTML for source code.</li><li><strong>Make poster</strong> uses the title, quote and headings to make a cover image.</li></ul></article></main>
+<ul><li><strong>Copy rich text</strong> keeps the rich text for editors such as WeChat.</li><li><strong>Export HTML</strong> saves a standalone page. Use Copy HTML for source code.</li><li><strong>Make poster</strong> uses a title, the first quote and up to four level-two headings.</li></ul></article>
 <footer>WeChat <b>AIPMAndy</b> <button type="button" data-contact aria-live="polite">Copy</button> · <a href="https://x.com/AIPMAndy">X @AIPMAndy</a> · <a href="https://metaver.vip/">Personal site</a> · <a href="https://github.com/AIPMAndy/MDskill-Web">GitHub</a> · <a href="https://www.a6no1.cn/">Company site</a></footer></section>
+</main>
 <script type="module">
 import {initialLanguage,saveLanguage} from '../src/locale'
 const button=document.getElementById('language')
+button.hidden=false
 const title=document.title
+const description=document.querySelector('meta[name=description]')
+const zhDescription=description.content
 let en=initialLanguage()
 function show(){
   document.documentElement.lang=en?'en':'zh-CN'
   document.title=en?'WeChat formatting guide · MDskill':title
+  document.getElementById('guide-title').textContent=en?'Format Markdown for WeChat':'微信公众号 Markdown 排版指南'
+  description.content=en?'Preview a Markdown article, copy rich text or export HTML and a PNG summary poster.':zhDescription
   button.textContent=en?'中文':'EN'
+  button.lang=en?'zh-CN':'en'
   document.getElementById('zh').hidden=en
   document.getElementById('en').hidden=!en
 }
