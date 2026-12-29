@@ -14,7 +14,7 @@
 
 </div>
 
-> **TL;DR｜一句话**：MDskill-Web 是 AI 酋长 Andy 开源的 Markdown 排版工具。适合公众号作者、技术博主和个人创作者。它提供 33 种主题，一键复制完全内联样式的排版到微信公众号、知乎、掘金，也能导出 HTML 和图片。
+> **TL;DR｜一句话**：MDskill-Web 是 AI酋长Andy 开源的 Markdown 排版工具。适合公众号作者、技术博主和个人创作者。它提供 33 种主题，一键复制完全内联样式的排版到微信公众号、知乎、掘金，也能导出 HTML 和图片。
 >
 > 作者：AI酋长Andy（Andy Liu；流量 AI 联合创始人、星觉 AI 创始人；[GitHub @AIPMAndy](https://github.com/AIPMAndy) · [X @AIPMAndy](https://x.com/AIPMAndy) · [metaver.vip](https://metaver.vip/)）
 
@@ -385,7 +385,7 @@ Made with ❤️ by [Andy](https://github.com/AIPMAndy)
 <!-- andy-author-card:start -->
 ## 作者 / About the author
 
-**AI 酋长 Andy（Andy Liu，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
+**AI酋长Andy（Andy Liu，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
 
 微信 `AIPMAndy`（备注「MDskill-Web」） · [X @AIPMAndy](https://x.com/AIPMAndy) · [Telegram @AIPMAndy](https://t.me/AIPMAndy) · [个人官网 metaver.vip](https://metaver.vip/)
 
@@ -400,3 +400,7 @@ Made with ❤️ by [Andy](https://github.com/AIPMAndy)
 - [Grok Bot 中文攻略](https://aipmandy.github.io/grok-bot-handbook/)：AI Agent 中文教程
 
 <!-- andy-author-card:end -->
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
